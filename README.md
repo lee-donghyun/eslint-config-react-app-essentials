@@ -114,7 +114,7 @@ This config extends the following rulesets:
 
 ## Requirements
 
-- ESLint >= 9.26.0
+- ESLint >= 9.21.0
 - Node.js >= 18
 
 ## License

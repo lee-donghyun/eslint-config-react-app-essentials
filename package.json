@@ -1,6 +1,6 @@
 {
   "name": "eslint-config-react-app-essentials",
-  "version": "22.1.1",
+  "version": "22.1.2",
   "description": "",
   "type": "module",
   "main": "./dist/index.js",
@@ -40,6 +40,6 @@
     "typescript-eslint": "^8.69.0"
   },
   "peerDependencies": {
-    "eslint": "^9.26.0"
+    "eslint": ">=9.21.0"
   }
 }
