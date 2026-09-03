@@ -35,6 +35,9 @@ jobs:
       - name: Build package
         run: pnpm run build
 
+      - name: Update npm CLI
+        run: npm install -g npm@latest
+
       - name: Publish to npm
         run: |
           CURRENT_VERSION=$(node -p "require('./package.json').version")
@@ -42,5 +45,5 @@ jobs:
             echo "Version $CURRENT_VERSION is already published to npm. Skipping publish."
           else
             echo "Publishing version $CURRENT_VERSION to npm via Trusted Publisher (OIDC)..."
-            pnpm publish --provenance --no-git-checks --access public
+            npm publish --provenance --access public
           fi
